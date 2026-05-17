@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Atomr Avatar Live Link",
+	"Description": "Receives CBOR-framed AvatarFrames over UDP from the atomr-agents harness and pushes them into UE5's Live Link as the 'AtomrAvatar' face subject.",
+	"Category": "Animation",
+	"CreatedBy": "atomr",
+	"CreatedByURL": "https://github.com/rustakka/atomr-agents",
+	"DocsURL": "https://github.com/rustakka/atomr-agents/blob/main/docs/avatar-harness.md",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"EngineVersion": "5.7.0",
+	"Modules": [
+		{
+			"Name": "AtomrAvatarLiveLink",
+			"Type": "Runtime",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64", "Linux" ]
+		}
+	],
+	"Plugins": [
+		{ "Name": "LiveLink",     "Enabled": true },
+		{ "Name": "UdpMessaging", "Enabled": true }
+	]
+}

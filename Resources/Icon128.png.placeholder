@@ -1,0 +1,15 @@
+This file is a placeholder for Resources/Icon128.png.
+
+Unreal Engine looks for `Resources/Icon128.png` (128x128 PNG, RGBA)
+as the plugin's thumbnail in the Plugins browser. We don't ship a
+binary PNG in source; please drop one in here before packaging.
+
+Quick recipe (ImageMagick):
+
+    convert -size 128x128 xc:'#1a1a1a' \
+        -fill '#7afcff' -draw 'circle 64,64 64,32' \
+        Resources/Icon128.png
+
+Or grab any 128x128 PNG and save it to Resources/Icon128.png.
+The plugin will load and run without it; you just get the default
+"missing icon" in the Plugins window.

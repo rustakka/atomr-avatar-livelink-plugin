@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "atomr-avatar-livelink-smoke"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+atomr-agents-avatar-core = { path = "/home/cognect/source/atomr-agents/crates/avatar-core" }
+atomr-agents-avatar-provider-livelink = { path = "/home/cognect/source/atomr-agents/crates/avatar-provider-livelink" }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
